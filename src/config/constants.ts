@@ -1,0 +1,13 @@
+export const Constants = {
+  APP_NAME: 'EnterpriseApp',
+  API_VERSION: 'v1',
+  DEFAULT_LANGUAGE: 'en-US',
+  SUPPORTED_LOCALES: ['en-US', 'es-ES', 'fr-FR'],
+  MAX_LOGIN_ATTEMPTS: 5,
+  PASSWORD_MIN_LENGTH: 8,
+  TOKEN_EXPIRATION: '1h',
+  DEFAULT_USER_ROLE: 'viewer',
+  PROJECT_LIMIT_FREE: 5,
+  PROJECT_LIMIT_PRO: 20,
+  PROJECT_LIMIT_ENTERPRISE: 'unlimited',
+};

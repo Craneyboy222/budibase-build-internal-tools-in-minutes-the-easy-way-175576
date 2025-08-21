@@ -1,0 +1,26 @@
+/* Utility styles */
+.hidden {
+  @apply hidden;
+}
+
+.visible {
+  @apply block;
+}
+
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.grid-cols-custom {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.aspect-ratio-16-9 {
+  @apply aspect-w-16 aspect-h-9;
+}

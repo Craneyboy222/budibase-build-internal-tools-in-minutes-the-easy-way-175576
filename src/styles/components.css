@@ -1,0 +1,28 @@
+/* Component styles */
+.modal {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center;
+}
+
+.modal-content {
+  @apply bg-white p-6 rounded shadow-lg;
+}
+
+.card {
+  @apply bg-white p-4 rounded shadow hover:shadow-lg transition-shadow;
+}
+
+.navbar {
+  @apply flex items-center justify-between p-4 bg-white shadow-md;
+}
+
+.dropdown {
+  @apply relative;
+}
+
+.dropdown-content {
+  @apply absolute right-0 mt-2 py-2 w-48 bg-white rounded-md shadow-xl z-20;
+}
+
+.dropdown-item {
+  @apply block px-4 py-2 text-gray-800 hover:bg-gray-100;
+}

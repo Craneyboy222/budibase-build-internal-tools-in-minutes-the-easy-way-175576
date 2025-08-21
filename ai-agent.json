@@ -1,0 +1,11 @@
+{
+  "agentCapabilities": {
+    "naturalLanguageProcessing": true,
+    "predictiveAnalysis": true,
+    "automatedTesting": true
+  },
+  "integrationPoints": {
+    "dataSources": ["PostgreSQL", "MongoDB"],
+    "apis": ["REST", "GraphQL"]
+  }
+}
